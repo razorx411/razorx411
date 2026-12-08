@@ -37,6 +37,10 @@
 
 ---
 
+https://git-wrapped.com/api/github/wrapped-card?username=razorx411&theme=2)](https://git-wrapped.com/profiles/razorx411?theme=2
+
+---
+
 ### 💬 Connect with Me
 <p align="center">
   <a href="https://misskey.id/@chibanayasuko"><img src="https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white" /></a>
