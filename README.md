@@ -32,14 +32,11 @@
 
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,idea,html,css,js,php,mysql,solidity,linux,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,solidity,php,laravel,js,nodejs,express,postgresql,mysql,linux,git,github,vscode,webstorm,idea" />
 </p>
 
 ---
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=razorx411&theme=2)](https://git-wrapped.com/profiles/razorx411?theme=2)
-
----
 
 ### 💬 Connect with Me
 <p align="center">
