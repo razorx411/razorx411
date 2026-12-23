@@ -18,7 +18,7 @@
         <br>
         <p>
           🔓 Unlock the <s>uncensored</s> version :
-          <a href="https://razorx411.vercel.app/" target="_blank">Here!</a>
+          <a href="https://portfolio.hafidf.workers.dev/" target="_blank">Here!</a>
         </p>
       </ul>
     </td>
