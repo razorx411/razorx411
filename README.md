@@ -1,1 +1,1 @@
-![Typing SVG](https://readme-stats-github.pages.dev/api/typing?lines=Deploying%20to%20AWS...%3BScaling%20up%20instances...%3BAutomating%20everything.%3BBuilding%20resilient%20systems.&theme=dark&color=%23c9d1d9&particleColor=%230d1117&background=%2357c7ff)
+
